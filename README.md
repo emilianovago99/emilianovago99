@@ -16,6 +16,24 @@
 
 </div>
 
+<!-- ============ PORTFOLIO ============ -->
+<table align="center">
+<tr>
+<td width="150" align="center">
+<a href="https://emilianovago99.github.io"><img src="https://emilianovago99.github.io/assets/avatar.svg" width="128" alt="Pixel-art avatar" /></a>
+</td>
+<td>
+
+### 🕹️ [Play my portfolio → emilianovago99.github.io](https://emilianovago99.github.io)
+
+A retro, game-themed personal site 🇲🇽🇺🇸 — **Spanish & English**.<br/>
+👾 Player profile · 📜 Quest log · 🎒 Inventory · 🗺️ Levels cleared · 🏆 Trophy room<br/>
+<sub>Psst… try the Konami code `↑↑↓↓←→←→BA` 🌈</sub>
+
+</td>
+</tr>
+</table>
+
 <!-- ============ PLAYER STATS ============ -->
 ## 👾 Player Profile
 
@@ -130,17 +148,19 @@ Mobile app built in a hackathon with a Python/FastAPI backend and C++ components
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=emilianovago99&show_icons=true&hide_border=true&bg_color=0b0b1e&title_color=ffd23f&icon_color=ff2e88&text_color=e8e8ff&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emilianovago99&layout=compact&hide_border=true&bg_color=0b0b1e&title_color=ffd23f&text_color=e8e8ff&langs_count=8" />
+<img src="https://streak-stats.demolab.com?user=emilianovago99&hide_border=true&background=0b0b1e&ring=ff2e88&fire=ffd23f&currStreakLabel=00f0ff&sideLabels=e8e8ff&currStreakNum=e8e8ff&sideNums=e8e8ff&dates=9a9ac8" alt="GitHub streak" />
 
-<img src="https://streak-stats.demolab.com?user=emilianovago99&hide_border=true&background=0b0b1e&ring=ff2e88&fire=ffd23f&currStreakLabel=00f0ff&sideLabels=e8e8ff&currStreakNum=e8e8ff&sideNums=e8e8ff&dates=9a9ac8" />
+<br/><br/>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/emilianovago99/emilianovago99/raw/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/emilianovago99/emilianovago99/raw/output/github-contribution-grid-snake.svg" />
+  <img src="https://github.com/emilianovago99/emilianovago99/raw/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contributions" />
+</picture>
 
-<!-- ============ SNAKE ============ -->
-<div align="center">
+<br/><br/>
 
-<img src="https://github.com/emilianovago99/emilianovago99/raw/output/github-contribution-grid-snake.svg" alt="Snake eating my contributions" />
+<a href="https://emilianovago99.github.io"><img src="https://img.shields.io/badge/▶_CONTINUE%3F-Visit_my_portfolio-ff2e88?style=for-the-badge&labelColor=0b0b1e" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:ff2e88,100:0b0b1e&height=110&section=footer&text=GAME%20OVER%3F%20%E2%80%94%20CONTINUE%20%E2%96%B6&fontSize=18&fontColor=ffd23f&fontAlignY=72" width="100%" />
 
