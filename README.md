@@ -92,7 +92,7 @@ languages: [Español (native), English (B1)]
 <tr>
 <td width="50%" valign="top">
 
-### 🚌 Bus Telematics System
+### 🚌 [Bus Telematics System](https://github.com/emilianovago99/volvo-telematica)
 `🥇 BOSS DEFEATED · HackaTec 2026`
 
 Cybersecure telematics for Volvo buses: independent sensors on Arduino UNO Q, MQTT over **mTLS + HMAC** with anti-replay, real-time **React/three.js** dashboard, Keycloak RBAC, Docker on Rocky Linux (SELinux), **79 automated tests**.
